@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the thesis that describes the method."
+title: "pbc_tools: periodic boundary conditions for Abaqus RVE meshes"
+type: software
+authors:
+  - family-names: Cai
+    given-names: Lei
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/heliolei/pbc_tools"
+references:
+  - type: thesis
+    thesis-type: "Doctoral thesis"
+    title: "Micromechanical Modelling of Fatigue Crack Initiation and Growth"
+    authors:
+      - family-names: Boeff
+        given-names: Martin
+    institution:
+      name: "Ruhr-Universität Bochum, Fakultät für Maschinenbau"
+    year: 2016
+    identifiers:
+      - type: other
+        value: "urn:nbn:de:hbz:294-50828"

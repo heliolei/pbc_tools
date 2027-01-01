@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pbc-tools"
+version = "1.0.0"
+description = "Generate Abaqus periodic boundary conditions (*Equation constraints) for cuboid RVE meshes"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Lei CAI"}]
+keywords = ["abaqus", "periodic boundary conditions", "RVE", "crystal plasticity", "finite elements"]
+
+[project.urls]
+Repository = "https://github.com/heliolei/pbc_tools"
+
+[project.scripts]
+pbc-generate = "pbc_tools.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

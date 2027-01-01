@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+
+# Generated output
+pbc_output/
+
+# Editors and assistant tools
+.vscode/
+.idea/
+.codebuddy/
+.claude/
+
+# Abaqus by-products
+*.rpy
+*.rpy.*
+*.jnl
+*.odb
+*.msg
+*.sta
+*.sim
+*.prt
+*.com
+*.dat
+*.lck
